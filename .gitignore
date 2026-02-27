@@ -1,0 +1,3 @@
+node_modules/
+pipeline/myenv/
+__pycache__/
